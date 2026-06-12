@@ -1,0 +1,23 @@
+html, body {
+    overflow-x: hidden;
+    touch-action: manipulation;
+    overscroll-behavior-x: contain;
+    background-color: #00c950;
+    min-height: 100dvh;
+}
+
+html .dark, body .dark {
+    background-color: #0a0a0a;
+}
+
+/* Modal Transition */
+.modal-open {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 1;
+}
+
+.modal-close {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    pointer-events: none;
+}
